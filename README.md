@@ -1,16 +1,38 @@
-# React + Vite
+# Authly
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Single Sign-On (SSO) and digital identity platform for fast and secure authentication across connected services.
 
-Currently, two official plugins are available:
+🌐 **Website:** [https://authly.uz](https://authly.uz)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+Authly provides a unified authentication experience with multiple sign-in options, profile management, multi-language support, and a Developer Console for managing client applications and webhooks.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Key Features
 
-## Expanding the Oxlint configuration
+- **Single Sign-On (SSO):** Unified sign-in flow across integrated services
+- **Flexible Authentication:** Support for Telegram, Google, phone number, and password-based sign-in
+- **Profile Management:** Account settings, avatar management, and linked accounts
+- **Developer Console:** Application credentials, webhook configuration, and integration tools
+- **Multi-language Support:** Built-in localization support
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+
+- **React**
+- **Vite**
+- **JavaScript**
+- **CSS**
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+## Scripts
+
+- `npm run dev` — Start development server
+- `npm run build` — Build for production
+- `npm run preview` — Preview production build
+- `npm run lint` — Run linter
